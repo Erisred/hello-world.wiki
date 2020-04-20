@@ -1,6 +1,6 @@
 [[Home]]
 
-Topics
+*Topics* <br/>
 [[Items]] <br/>
 [[Formulas]] <br/>
 [[Planning]] <br/>
